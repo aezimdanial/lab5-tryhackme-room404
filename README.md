@@ -6,7 +6,6 @@
 
 - Room Name - Room 404 (Hacker Holidays 2026, Day 2), The Byte Lotus Hotel
 - Room URL - https://tryhackme.com/room/hh-room404-804573bf
-- Category - Web, Difficulty Very Easy, 30 points
 - Target Machine IP - 10.48.150.135 on port 8080
 - Attacker Machine - TryHackMe AttackBox, 10.48.164.5
 
